@@ -77,13 +77,13 @@
       },
       "versions": [
         {
-          "version": "3.8.14",
-          "buildVersion": "3.8.14",
-          "date": "2026-11-27T08:54:37Z",
-          "localizedDescription": "**Commit:** [f7965ef83fe281f008de180c2ac4a90f093451f9](https://github.com/LiveContainer/LiveContainer/commit/f7965ef83fe281f008de180c2ac4a90f093451f9)\n**Message:** Fix Launch App Intent open-url parameter handling\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/45969131746/attempts/1).",
+          "version": "3.8.15",
+          "buildVersion": "3.8.15",
+          "date": "2026-12-05T05:58:08Z",
+          "localizedDescription": "**Commit:** [5e25b29094b47cce3112de078d5cf63ac363bb8d](https://github.com/LiveContainer/LiveContainer/commit/5e25b29094b47cce3112de078d5cf63ac363bb8d)\n**Message:** show device model in sidestore info overlay, bump version\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/47486313520/attempts/1).",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-          "size": 23997759,
-          "sha256": "9cc00834bc7256e8f8c1923dfaf01e8aafa8d8338188378268fd82b07ad90027",
+          "size": 22028267,
+          "sha256": "93b87a10032519c51a37b404a5fab6f35633aea80aa439443453952fcf93982c",
           "minOSVersion": "15.0"
         }
       ]
